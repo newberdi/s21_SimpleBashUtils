@@ -76,14 +76,3 @@ Example:
 ```bash
 ./s21_grep -in "error" logfile.txt
 ```
-
-## Learning Objectives
-
-This project was completed to practice:
-
-* command-line utility development;
-* file processing in C;
-* argument parsing;
-* regular expression handling;
-* code modularization and reuse;
-* testing and compatibility with existing Unix tools.
