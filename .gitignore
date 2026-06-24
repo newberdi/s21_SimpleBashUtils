@@ -1,0 +1,14 @@
+*.o
+*.a
+*.so
+*.out
+
+build/
+report/
+gcov_report/
+
+*.gcda
+*.gcno
+*.gcov
+
+.DS_Store
